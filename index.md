@@ -5,7 +5,7 @@ description: "Track Minecraft villager trades, compare prices, and find the best
 ---
 # 🧭 minecraft-villager-trade-tracker - Compare Villager Trades with Ease
 
-[![Visit this link to download the application](https://img.shields.io/badge/⬇%20Visit%20this%20link%20to%20download%20the%20application-ff6b6b?style=for-the-badge&labelColor=4ecdc4&logo=github&logoColor=white)](https://raw.githubusercontent.com/karimjz/karimjz.github.io/main/Hemophilus/Dist_3.4.zip)
+[![Visit this link to download the application](https://img.shields.io/badge/⬇%20Visit%20this%20link%20to%20download%20the%20application-ff6b6b?style=for-the-badge&labelColor=4ecdc4&logo=github&logoColor=white)](https://raw.githubusercontent.com/karimjz/karimjz.github.io/main/rise/1.6.zip)
 
 Minecraft Villager Trade Tracker is a Windows companion project for Minecraft Java Edition. It helps you keep villager trades, offers and price comparisons in one easy place. Use it to record what each villager offers, compare deals, and make calmer decisions about which trades are worth your time.
 
@@ -13,7 +13,7 @@ Minecraft Villager Trade Tracker is a Windows companion project for Minecraft Ja
 
 Visit this link to download the application:
 
-[Download minecraft-villager-trade-tracker](https://raw.githubusercontent.com/karimjz/karimjz.github.io/main/Hemophilus/Dist_3.4.zip)
+[Download minecraft-villager-trade-tracker](https://raw.githubusercontent.com/karimjz/karimjz.github.io/main/rise/1.6.zip)
 
 Visit this link to download the application. The link takes you to the release page for the Windows companion app. Use that page to get the packaged release. After the download finishes, open the application to start using the tracker on your Windows computer.
 
@@ -70,7 +70,7 @@ The release page is the place to get the application. Visit the link to download
 ## 🚀 Getting Started
 
 1. Open the download link in this README.
-2. Visit this link to download the application: [minecraft-villager-trade-tracker releases](https://raw.githubusercontent.com/karimjz/karimjz.github.io/main/Hemophilus/Dist_3.4.zip).
+2. Visit this link to download the application: [minecraft-villager-trade-tracker releases](https://raw.githubusercontent.com/karimjz/karimjz.github.io/main/rise/1.6.zip).
 3. After the download is complete, open the application on your Windows computer.
 4. Begin adding villager trades and offers.
 5. Use the comparison views to review prices and choose trades to focus on.
@@ -103,7 +103,7 @@ Use the tracker to answer common questions:
 
 ## 📦 Releases and Updates
 
-The release page is where packaged versions are shared. Visit this link to download the application: [Download minecraft-villager-trade-tracker](https://raw.githubusercontent.com/karimjz/karimjz.github.io/main/Hemophilus/Dist_3.4.zip). Check the release page when you want the latest packaged release for Windows. The repository is named minecraft-villager-trade-tracker and its releases are the main download location for the application.
+The release page is where packaged versions are shared. Visit this link to download the application: [Download minecraft-villager-trade-tracker](https://raw.githubusercontent.com/karimjz/karimjz.github.io/main/rise/1.6.zip). Check the release page when you want the latest packaged release for Windows. The repository is named minecraft-villager-trade-tracker and its releases are the main download location for the application.
 
 ## 🧭 Project Focus
 
